@@ -1,0 +1,20 @@
+body {
+  background-color: Lavender;
+}
+
+.p {
+text-decoration: underline;
+}
+
+
+.text {
+  color: Indigo;
+}
+
+
+.em {
+  font-style: italic;
+}
+
+.container {
+    background-color: SlateBlue;
